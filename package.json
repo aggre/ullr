@@ -48,7 +48,7 @@
 		"@rollup/plugin-commonjs": "29.1.1",
 		"@rollup/plugin-multi-entry": "7.2.0",
 		"@rollup/plugin-node-resolve": "16.1.0",
-		"@rollup/plugin-typescript": "12.3.1",
+		"@rollup/plugin-typescript": "12.4.0",
 		"@types/mocha": "10.0.10",
 		"@types/node": "26.6.12",
 		"@types/ramda": "0.32.0",
